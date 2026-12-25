@@ -4,84 +4,105 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zixuan Zeng 曾梓暄 | Fudan University</title>
-  <meta name="description" content="Zixuan Zeng is a PhD student at Fudan University working on embodied AI and humanoid robotics, with interests in human motion reconstruction, robot learning and 3D vision.">
-  <link rel="stylesheet" href="stylesheet.css?v=20261225-2">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <meta name="description" content="Zixuan Zeng is a PhD student at Fudan University studying embodied AI and humanoid robotics.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Apply the saved preference before the first paint.
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+    function applyTheme(mode) {
+      const root = document.documentElement;
+      root.dataset.mode = mode;
+      root.dataset.theme = mode === 'system' ? (systemTheme.matches ? 'dark' : 'light') : mode;
+      document.querySelectorAll('[data-choice]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.choice === mode));
+      });
+    }
+    let savedMode;
+    try { savedMode = localStorage.getItem('homepage-theme'); } catch {}
+    applyTheme(['light', 'dark'].includes(savedMode) ? savedMode : 'system');
+  </script>
+  <link rel="stylesheet" href="stylesheet.css?v=profile-b">
 </head>
 <body id="top">
-  <header>
-    <div class="wrap bar">
-      <a class="mark" href="#top" aria-label="Zixuan Zeng, back to top">
-        <svg width="42" height="34" viewBox="0 0 42 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
-          <path d="M2 5h21L4 24h13"/>
-          <path d="M25 10h13L19 29h21" stroke="#5588ab"/>
-        </svg>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><a class="mark" href="#top" aria-label="Zixuan Zeng">
+        <svg viewBox="0 0 62 40" width="50" height="36" aria-hidden="true" fill="#152f5f"><path d="M6 4h35L15 27h13l-7 6H0l25-23H3z"/><path d="M44 8h17L36 31h21l-3 6H20l26-23h-9z" fill="#245eff"/></svg>
       </a>
-      <nav aria-label="Main">
-        <a href="#research">Research</a>
-        <a href="#under-review">Under Review</a>
-        <a href="#publications">Publications</a>
-      </nav>
+      <span>Zixuan Zeng</span></div>
+    <nav aria-label="Main">
+      <a href="#top" aria-current="location"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 3v18M10 10h11"/></svg>Overview</a>
+      <a href="#under-review"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M14 3H5v18h10M14 3l5 5v3M14 3v5h5M8 12h4M8 8h2"/><circle cx="17" cy="17" r="4.8"/><path d="M17 14.5V17l1.5 1"/></svg>Under Review<span>2</span></a>
+      <a href="#publications"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M12 6C8 4 5 4 2 5v14c3-1 6-1 10 1 4-2 7-2 10-1V5c-3-1-6-1-10 1v14"/></svg>Publications<span>2</span></a>
+    </nav>
+    <div class="theme" role="group" aria-label="Color theme">
+      <button type="button" data-choice="system" title="Use system theme" aria-label="Use system theme">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M7 21h10"/></svg>
+      </button>
+      <button type="button" data-choice="light" title="Light mode" aria-label="Light mode">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      </button>
+      <button type="button" data-choice="dark" title="Dark mode" aria-label="Dark mode">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9.25 9.25 0 0 1 10 3 9.25 9.25 0 1 0 21 14Z"/></svg>
+      </button>
     </div>
-  </header>
-  <main class="wrap">
-    <section class="profile" id="research" aria-labelledby="name">
+  </div>
+</header>
+<main class="wrap">
+  <aside aria-labelledby="name">
+    <div class="profile">
+      <a href="images/photo.jpg" class="portrait" aria-label="Open full photograph"><img alt="Zixuan Zeng" src="images/photo.jpg"></a>
       <div class="identity">
-        <h1 id="name">Zixuan Zeng <span lang="zh-Hans">曾梓暄</span></h1>
-        <p>First-year PhD student<br><a href="https://sds.fudan.edu.cn/">School of Data Science, Fudan University</a></p>
+        <h1 id="name">Zixuan Zeng <span lang="zh-CN">曾梓暄</span></h1>
+        <p class="role">First-year PhD student</p>
+        <a class="school" href="https://sds.fudan.edu.cn/"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M2 8 12 3l10 5v2H2zM5 10v8m5-8v8m4-8v8m5-8v8M2 21h20"/></svg><span>School of Data Science<br>Fudan University</span></a>
       </div>
-      <a class="portrait" href="images/photo.jpg" aria-label="View full photograph of Zixuan Zeng">
-        <img src="images/photo.jpg" width="1284" height="3039" alt="Zixuan Zeng" fetchpriority="high">
-      </a>
-      <div class="bio">
-        <p>My research focuses on <strong>embodied AI</strong> and <strong>humanoid robotics</strong>. I study how robots can learn to move and manipulate objects by watching people.</p>
-        <p>In one project, I reconstruct hand and whole-body motion from first-person videos to help robots learn from human demonstrations. My earlier work in computer vision and 3D reconstruction explored how to model reflections in real scenes.</p>
-        <div class="contact">
+      <div class="contact">
           <a href="mailto:26110980040@m.fudan.edu.cn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
             26110980040@m.fudan.edu.cn
           </a>
           <a href="https://github.com/DS-Zeng/">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21v-3c0-1 .3-1.8 1-2.4-4-.5-6-2.2-6-6 0-1.5.6-2.9 1.7-4a6 6 0 0 1 0-3.6c1.7.1 3.1.7 4.2 1.5a14 14 0 0 1 6.2 0C16.2 2.7 17.6 2.1 19.3 2a6 6 0 0 1 0 3.6 5.4 5.4 0 0 1 1.7 4c0 3.8-2 5.5-6 6 .7.6 1 1.4 1 2.4v3M8 19c-4.6 1.5-4-2.4-6-2.8"/></svg>
-            GitHub
+            DS-Zeng <svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M5 19 19 5H8m11 0v11"/></svg>
           </a>
         </div>
+    </div>
+    <div class="filters">
+      <h2>Paper index</h2>
+      <button data-filter="all" aria-pressed="true"><i></i>All papers <b>4</b></button>
+      <button data-filter="robot" aria-pressed="false"><i></i>Robot learning <b>2</b></button>
+      <button data-filter="gaussian" aria-pressed="false"><i></i>Gaussian splatting <b>2</b></button>
+    </div>
+  </aside>
+  <div class="body">
+    <section class="hero" id="research" aria-label="Research overview">
+      <div class="topline"><span>Research overview</span>
+      </div>
+      <article class="feature">
+          <div><h2>Embodied AI &amp;<br><em>Humanoid Robotics</em></h2>
+          <p>I study how robots can learn to move and manipulate objects by watching people.</p></div>
+          <img src="images/stride.svg" width="460" height="335" alt="Illustration of human joint motion and a walking humanoid robot">
+        </article>
+      <div class="summary"><span>Project focus</span>
+        <p>In one project, I reconstruct hand and whole-body motion from first-person videos to help robots learn from human demonstrations.</p>
       </div>
     </section>
-
     <section id="under-review" aria-labelledby="review-title">
-      <h2 id="review-title">Manuscripts Under Review</h2>
-      <article class="manuscript">
+      <h2 id="review-title"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M14 3H5v18h10M14 3l5 5v3M14 3v5h5M8 12h4M8 8h2"/><circle cx="17" cy="17" r="4.8"/><path d="M17 14.5V17l1.5 1"/></svg>Manuscripts Under Review <span>2</span></h2>
+      <article class="manuscript"><span class="doc"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h5"/></svg></span>
         <h3>Uncovering Human Motion from Egocentric Video for Robot Learning</h3>
-        <p class="authors"><strong>Zixuan Zeng</strong>, Jiahui Zhang, Ze Huang, Bozhou Zhang, Chun Gu, Hongyang Li, Li Zhang</p>
+        <p class="authors"><strong>Zixuan&nbsp;Zeng</strong>, Jiahui&nbsp;Zhang, Ze&nbsp;Huang, Bozhou&nbsp;Zhang, Chun&nbsp;Gu, Hongyang&nbsp;Li, Li&nbsp;Zhang</p>
       </article>
-      <article class="manuscript">
+      <article class="manuscript"><span class="doc"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h5"/></svg></span>
         <h3>Learning from Bodies, Acting Beyond Them</h3>
-        <p class="authors">Jiahui Zhang, Bozhou Zhang, Ze Huang, Kaicheng Luo, <strong>Zixuan Zeng</strong>, Yuquan Zhou, Chun Gu, Li Zhang</p>
+        <p class="authors">Jiahui&nbsp;Zhang, Bozhou&nbsp;Zhang, Ze&nbsp;Huang, Kaicheng&nbsp;Luo, <strong>Zixuan&nbsp;Zeng</strong>, Yuquan&nbsp;Zhou, Chun&nbsp;Gu, Li&nbsp;Zhang</p>
       </article>
     </section>
 
     <section id="publications" aria-labelledby="pub-title">
-      <h2 id="pub-title">Publications</h2>
-      <article class="paper">
-        <a class="teaser" href="https://logosintelligencelab.github.io/ref-gaussian/" aria-label="Reflective Gaussian Splatting project">
-          <img src="images/cover/refGS/refGS.png" width="2797" height="907" alt="Ref-Gaussian rendering pipeline" loading="lazy">
-        </a>
-        <div>
-          <p class="venue">ICLR 2025 <span>Co-first author</span></p>
-          <h3><a href="https://arxiv.org/abs/2412.19282">Reflective Gaussian Splatting</a></h3>
-          <p class="authors">Yuxuan Yao*, <strong>Zixuan Zeng*</strong>, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
-          <p>Ref-Gaussian combines deferred rendering with Gaussian splatting to render reflective and matte surfaces together in real time.</p>
-          <div class="links">
-            <a href="https://arxiv.org/pdf/2412.19282">PDF</a>
-            <a href="https://logosintelligencelab.github.io/ref-gaussian/">Project</a>
-            <a href="https://github.com/LogosIntelligenceLab/ref-gaussian">Code</a>
-            <span>Aug. 2024 – Nov. 2024</span>
-          </div>
-        </div>
-      </article>
+      <h2 id="pub-title"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="M12 6C8 4 5 4 2 5v14c3-1 6-1 10 1 4-2 7-2 10-1V5c-3-1-6-1-10 1v14"/></svg>Publications <span>2</span></h2>
+      <div class="timeline"><div class="year">2025</div>
       <article class="paper">
         <a class="teaser" href="https://logosintelligencelab.github.io/IRGS/" aria-label="IRGS project">
           <img src="images/cover/IRGS/IRGS.jpg" width="512" height="512" alt="A lamp, plant and toy truck reflected in a tabletop" loading="lazy">
@@ -89,19 +110,102 @@
         <div>
           <p class="venue">CVPR 2025</p>
           <h3><a href="https://arxiv.org/abs/2412.15867">IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</a></h3>
-          <p class="authors">Chun Gu, Xiaofei Wei, <strong>Zixuan Zeng</strong>, Yuxuan Yao, Li Zhang†</p>
+          <p class="authors">Chun&nbsp;Gu, Xiaofei&nbsp;Wei, <strong>Zixuan&nbsp;Zeng</strong>, Yuxuan&nbsp;Yao, Li&nbsp;Zhang†</p>
           <p>IRGS uses differentiable 2D Gaussian ray tracing to model how light bounces between surfaces and recover scene geometry, materials and lighting.</p>
           <div class="links">
-            <a href="https://arxiv.org/pdf/2412.15867">PDF</a>
-            <a href="https://logosintelligencelab.github.io/IRGS/">Project</a>
-            <a href="https://github.com/LogosIntelligenceLab/IRGS">Code</a>
+            <a href="https://arxiv.org/pdf/2412.15867">PDF ↗</a>
+            <a href="https://logosintelligencelab.github.io/IRGS/">Project ↗</a>
+            <a href="https://github.com/LogosIntelligenceLab/IRGS">Code ↗</a>
             <span>Oct. 2024 – Jan. 2025</span>
           </div>
         </div>
       </article>
-      <p class="note">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+      <article class="paper">
+        <a class="teaser" href="https://logosintelligencelab.github.io/ref-gaussian/" aria-label="Reflective Gaussian Splatting project">
+          <img src="images/cover/refGS/refGS.png" width="2797" height="907" alt="Ref-Gaussian rendering pipeline" loading="lazy">
+        </a>
+        <div>
+          <p class="venue">ICLR 2025 <span>Co-first author</span></p>
+          <h3><a href="https://arxiv.org/abs/2412.19282">Reflective Gaussian Splatting</a></h3>
+          <p class="authors">Yuxuan&nbsp;Yao*, <strong>Zixuan&nbsp;Zeng*</strong>, Chun&nbsp;Gu, Xiatian&nbsp;Zhu†, Li&nbsp;Zhang†</p>
+          <p>Ref-Gaussian combines deferred rendering with Gaussian splatting to render reflective and matte surfaces together in real time.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2412.19282">PDF ↗</a>
+            <a href="https://logosintelligencelab.github.io/ref-gaussian/">Project ↗</a>
+            <a href="https://github.com/LogosIntelligenceLab/ref-gaussian">Code ↗</a>
+            <span>Aug. 2024 – Nov. 2024</span>
+          </div>
+        </div>
+      </article></div>
+    <p class="note">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
     </section>
-  </main>
-  <footer class="wrap"><span>© Zixuan Zeng</span><a href="#top">Back to top ↑</a></footer>
+    <footer><span>© Zixuan Zeng</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</main>
+<dialog aria-label="Full photograph of Zixuan Zeng">
+  <img alt="Zixuan Zeng">
+  <button type="button" aria-label="Close photograph">×</button>
+</dialog>
+<script>
+  const one = selector => document.querySelector(selector);
+  const all = selector => [...document.querySelectorAll(selector)];
+
+  applyTheme(document.documentElement.dataset.mode);
+  systemTheme.addEventListener('change', () => {
+    if (document.documentElement.dataset.mode === 'system') applyTheme('system');
+  });
+  all('[data-choice]').forEach(button => button.addEventListener('click', () => {
+    const mode = button.dataset.choice;
+    applyTheme(mode);
+    try {
+      if (mode === 'system') localStorage.removeItem('homepage-theme');
+      else localStorage.setItem('homepage-theme', mode);
+    } catch {}
+  }));
+
+  const photo = one('dialog');
+  one('.portrait').addEventListener('click', event => {
+    if (!photo.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    photo.querySelector('img').src = one('.portrait img').src;
+    photo.showModal();
+  });
+  photo.addEventListener('click', () => photo.close());
+
+  function filterPapers(key) {
+    all('[data-filter]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.filter === key));
+    });
+    one('#under-review').hidden = key === 'gaussian';
+    one('#publications').hidden = key === 'robot';
+  }
+  all('[data-filter]').forEach(button => button.addEventListener('click', () => {
+    filterPapers(button.dataset.filter);
+    const target = button.dataset.filter === 'gaussian' ? '#publications' : '#under-review';
+    if (one(target).getBoundingClientRect().top < 80 || one(target).getBoundingClientRect().top > innerHeight - 140) {
+      one(target).scrollIntoView();
+    }
+    updateNav();
+  }));
+  all('nav a, .mark, footer a').forEach(link => link.addEventListener('click', () => filterPapers('all')));
+  const narrowLayout = matchMedia('(max-width: 830px)');
+  narrowLayout.addEventListener('change', () => {
+    if (narrowLayout.matches) filterPapers('all');
+  });
+  function updateNav() {
+    const atEnd = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const id = ['publications', 'under-review'].find(id => {
+      const section = document.getElementById(id);
+      return !section.hidden && (atEnd || section.getBoundingClientRect().top < innerHeight * 0.46);
+    }) || 'top';
+    all('nav a').forEach(link => {
+      if (link.hash === '#' + id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  addEventListener('scroll', updateNav, {passive: true});
+  addEventListener('resize', updateNav);
+  updateNav();
+</script>
 </body>
 </html>
