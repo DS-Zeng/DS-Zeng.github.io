@@ -1,89 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zixuan Zeng - 曾梓暄</title>
-    <meta name="description" content="Zixuan Zeng, PhD student at the School of Data Science, Fudan University. Research in computer vision, 3D reconstruction, and embodied artificial intelligence.">
-    <link rel="stylesheet" href="stylesheet.css?v=20261225">
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
-  </head>
-
-  <body>
-    <main>
-      <header class="profile">
-        <div>
-          <h1>Zixuan Zeng <span lang="zh-Hans">曾梓暄</span></h1>
-          <p>I am a first-year PhD student at the School of Data Science, Fudan University.</p>
-          <p>My research interests include computer vision, 3D reconstruction, and embodied artificial intelligence.</p>
-          <div class="contact">
-            <a href="mailto:26110980040@m.fudan.edu.cn">26110980040@m.fudan.edu.cn</a>
-            <a href="https://github.com/DS-Zeng/">GitHub</a>
-          </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zixuan Zeng 曾梓暄 | Fudan University</title>
+  <meta name="description" content="Zixuan Zeng is a PhD student at Fudan University working on embodied AI and humanoid robotics, with interests in human motion reconstruction, robot learning and 3D vision.">
+  <link rel="stylesheet" href="stylesheet.css?v=20261225-2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+</head>
+<body id="top">
+  <header>
+    <div class="wrap bar">
+      <a class="mark" href="#top" aria-label="Zixuan Zeng, back to top">
+        <svg width="42" height="34" viewBox="0 0 42 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5">
+          <path d="M2 5h21L4 24h13"/>
+          <path d="M25 10h13L19 29h21" stroke="#5588ab"/>
+        </svg>
+      </a>
+      <nav aria-label="Main">
+        <a href="#research">Research</a>
+        <a href="#under-review">Under Review</a>
+        <a href="#publications">Publications</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="profile" id="research" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Zixuan Zeng <span lang="zh-Hans">曾梓暄</span></h1>
+        <p>First-year PhD student<br><a href="https://sds.fudan.edu.cn/">School of Data Science, Fudan University</a></p>
+      </div>
+      <a class="portrait" href="images/photo.jpg" aria-label="View full photograph of Zixuan Zeng">
+        <img src="images/photo.jpg" width="1284" height="3039" alt="Zixuan Zeng" fetchpriority="high">
+      </a>
+      <div class="bio">
+        <p>My research focuses on <strong>embodied AI</strong> and <strong>humanoid robotics</strong>. I study how robots can learn to move and manipulate objects by watching people.</p>
+        <p>I work on recovering hand and whole-body motion from first-person videos for robot learning. My earlier work in computer vision and 3D reconstruction explored how to model reflections in real scenes.</p>
+        <div class="contact">
+          <a href="mailto:26110980040@m.fudan.edu.cn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+            26110980040@m.fudan.edu.cn
+          </a>
+          <a href="https://github.com/DS-Zeng/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21v-3c0-1 .3-1.8 1-2.4-4-.5-6-2.2-6-6 0-1.5.6-2.9 1.7-4a6 6 0 0 1 0-3.6c1.7.1 3.1.7 4.2 1.5a14 14 0 0 1 6.2 0C16.2 2.7 17.6 2.1 19.3 2a6 6 0 0 1 0 3.6 5.4 5.4 0 0 1 1.7 4c0 3.8-2 5.5-6 6 .7.6 1 1.4 1 2.4v3M8 19c-4.6 1.5-4-2.4-6-2.8"/></svg>
+            GitHub
+          </a>
         </div>
-        <a href="images/photo.jpg" class="portrait">
-          <img src="images/photo.jpg" alt="Zixuan Zeng">
+      </div>
+    </section>
+
+    <section id="under-review" aria-labelledby="review-title">
+      <h2 id="review-title">Manuscripts Under Review</h2>
+      <article class="manuscript">
+        <h3>Uncovering Human Motion from Egocentric Video for Robot Learning</h3>
+        <p class="authors"><strong>Zixuan Zeng</strong>, Jiahui Zhang, Ze Huang, Bozhou Zhang, Chun Gu, Hongyang Li, Li Zhang</p>
+      </article>
+      <article class="manuscript">
+        <h3>Learning from Bodies, Acting Beyond Them</h3>
+        <p class="authors">Jiahui Zhang, Bozhou Zhang, Ze Huang, Kaicheng Luo, <strong>Zixuan Zeng</strong>, Yuquan Zhou, Chun Gu, Li Zhang</p>
+      </article>
+    </section>
+
+    <section id="publications" aria-labelledby="pub-title">
+      <h2 id="pub-title">Publications</h2>
+      <article class="paper">
+        <a class="teaser" href="https://logosintelligencelab.github.io/ref-gaussian/" aria-label="Reflective Gaussian Splatting project">
+          <img src="images/cover/refGS/refGS.png" width="2797" height="907" alt="Ref-Gaussian rendering pipeline" loading="lazy">
         </a>
-      </header>
-
-      <section>
-        <h2>Manuscripts Under Review</h2>
-        <article class="manuscript">
-          <h3>Uncovering Human Motion from Egocentric Video for Robot Learning</h3>
-          <p><strong>Zixuan Zeng</strong>, Jiahui Zhang, Ze Huang, Bozhou Zhang, Chun Gu, Hongyang Li, Li Zhang</p>
-        </article>
-        <article class="manuscript">
-          <h3>Learning from Bodies, Acting Beyond Them</h3>
-          <p>Jiahui Zhang, Bozhou Zhang, Ze Huang, Kaicheng Luo, <strong>Zixuan Zeng</strong>, Yuquan Zhou, Chun Gu, Li Zhang</p>
-        </article>
-      </section>
-
-      <section>
-        <h2>Projects &amp; Publications</h2>
-        <!-- Ref-GS -->
-        <div class="project-item">
-          <div class="project-image">
-            <img src="images/cover/refGS/refGS.png" alt="3D Reconstruction">
-            <div class="tag">3D Reconstruction</div>
-          </div>
-
-          <div class="project-info">
-            <h3>Reflective Gaussian Splatting</h3>
-
-            <p><strong>Authors:</strong> Yuxuan Yao*, <b>Zixuan Zeng</b>*, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
-            <p><strong>Duration:</strong> <span class="highlight">Aug. 2024 – Nov. 2024</span> <span class="status">ICLR 2025</span></p>
-
-            <p><strong>Description:</strong> Ref-Gaussian is a framework for real-time high-quality rendering that integrates physically based deferred rendering and Gaussian-grounded inter-reflection to unify reflective and non-reflective scene reconstruction.</p>
-            <div class="links">
-              <a href="https://arxiv.org/pdf/2412.19282" class="paper-link">PDF</a>
-              <a href="https://fudan-zvg.github.io/ref-gaussian/" class="paper-link">Project</a>
-              <a href="https://github.com/fudan-zvg/ref-gaussian" class="paper-link">GitHub</a>
-            </div>
+        <div>
+          <p class="venue">ICLR 2025 <span>Co-first author</span></p>
+          <h3><a href="https://arxiv.org/abs/2412.19282">Reflective Gaussian Splatting</a></h3>
+          <p class="authors">Yuxuan Yao*, <strong>Zixuan Zeng*</strong>, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
+          <p>Ref-Gaussian combines deferred rendering with Gaussian splatting to render reflective and matte surfaces together in real time.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2412.19282">PDF</a>
+            <a href="https://logosintelligencelab.github.io/ref-gaussian/">Project</a>
+            <a href="https://github.com/LogosIntelligenceLab/ref-gaussian">Code</a>
+            <span>Aug. 2024 – Nov. 2024</span>
           </div>
         </div>
-
-        <!-- IRGS -->
-        <div class="project-item">
-          <div class="project-image">
-            <img src="images/cover/IRGS/IRGS.jpg" alt="3D Reconstruction">
-            <div class="tag">3D Reconstruction</div>
-          </div>
-
-          <div class="project-info">
-            <h3>IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</h3>
-
-            <p><strong>Authors:</strong> Chun Gu, Xiaofei Wei, <b>Zixuan Zeng</b>, Yuxuan Yao, Li Zhang†</p>
-            <p><strong>Duration:</strong> <span class="highlight">Oct. 2024 – Jan. 2025</span> <span class="status">CVPR 2025</span></p>
-
-            <p><strong>Description:</strong> In this paper, we introduce inter-reflective Gaussian splatting for inverse rendering. We apply the full rendering equation without simplification and compute incident radiance on the fly using the proposed differentiable 2D Gaussian ray tracing. </p>
-            <div class="links">
-              <a href="https://arxiv.org/pdf/2412.15867" class="paper-link">PDF</a>
-              <a href="https://fudan-zvg.github.io/IRGS" class="paper-link">Project</a>
-              <a href="https://github.com/fudan-zvg/IRGS" class="paper-link">GitHub</a>
-            </div>
+      </article>
+      <article class="paper">
+        <a class="teaser" href="https://logosintelligencelab.github.io/IRGS/" aria-label="IRGS project">
+          <img src="images/cover/IRGS/IRGS.jpg" width="512" height="512" alt="A lamp, plant and toy truck reflected in a tabletop" loading="lazy">
+        </a>
+        <div>
+          <p class="venue">CVPR 2025</p>
+          <h3><a href="https://arxiv.org/abs/2412.15867">IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</a></h3>
+          <p class="authors">Chun Gu, Xiaofei Wei, <strong>Zixuan Zeng</strong>, Yuxuan Yao, Li Zhang†</p>
+          <p>IRGS uses differentiable 2D Gaussian ray tracing to model how light bounces between surfaces and recover scene geometry, materials and lighting.</p>
+          <div class="links">
+            <a href="https://arxiv.org/pdf/2412.15867">PDF</a>
+            <a href="https://logosintelligencelab.github.io/IRGS/">Project</a>
+            <a href="https://github.com/LogosIntelligenceLab/IRGS">Code</a>
+            <span>Oct. 2024 – Jan. 2025</span>
           </div>
         </div>
-      </section>
-    </main>
-  </body>
+      </article>
+      <p class="note">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>© Zixuan Zeng</span><a href="#top">Back to top ↑</a></footer>
+</body>
 </html>
