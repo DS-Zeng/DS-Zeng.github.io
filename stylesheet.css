@@ -1,206 +1,196 @@
-body,
-td,
-th,
-tr,
-p,
-a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-}
-
-.section {
-  margin-top: 30px;
-}
-
-.section-title {
-  font-size: 22px;
-  font-weight: bold;
-  color: #1772d0;
-  border-bottom: 2px solid #1772d0;
-  display: inline-block;
-  margin-bottom: 20px;
-}
-
-.section p {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333;
-}
-
-.section ul {
-  list-style: disc inside;
-  padding-left: 20px;
-}
-
-.section ul li {
-  font-size: 16px;
-  line-height: 1.6;
-  color: #333;
-  margin-bottom: 10px;
-}
-
-
-.email-list {
-  text-align: center;
-  margin: 20px 0; /* 上下间距更宽 */
-}
-
-.email-list a {
-  display: block; /* 每个邮箱单独占一行 */
-  font-size: 14px; /* 较小的字体 */
-  color: #333; /* 深灰色字体 */
-  text-decoration: none; /* 去掉下划线 */
-  margin: 5px 0; /* 每个邮箱之间的间距 */
-  transition: color 0.3s ease;
-}
-
-.email-list a:hover {
-  color: #1772d0; /* 鼠标悬停时变为蓝色 */
-}
-
-
-.github-link {
-  display: inline-block;
-  margin: 10px auto;
-  padding: 6px 12px; /* 调整按钮大小为更小尺寸 */
-  font-size: 14px; /* 较小字体 */
-  font-weight: bold;
-  color: #fff; /* 白色文字 */
-  background-color: #333; /* 深灰色背景 */
-  border-radius: 5px;
-  text-decoration: none;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.github-link:hover {
-  background-color: #555; /* 鼠标悬停时为更浅的灰色 */
-  transform: translateY(-2px); /* 鼠标悬停时轻微上移 */
-}
-
-.github-link:active {
-  background-color: #777; /* 点击时更浅灰色 */
-  transform: translateY(0); /* 点击时复位 */
-}
-
-
-
-.name {
-  padding-top: 20px;
+body {
   margin: 0;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
-  font-weight: bold; /* 加粗字体，增强视觉冲击力 */
-  color: #1a1a1a; /* 深灰色，更现代化的风格 */
+  color: #283441;
+  font: 16px/1.55 'Lato', Verdana, Helvetica, sans-serif;
 }
 
-.section-title {
-  font-size: 22px;
-  font-weight: bold;
-  color: rgba(0, 0, 0, 1);
-  border-bottom: 2px solid rgba(0, 0, 0, 1);
-  display: inline-block;
-  margin-bottom: 20px;
+main {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+a {
+  color: #105fae;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #003565;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  color: #172331;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h1 span {
+  font-size: 0.68em;
+  font-weight: 400;
+  color: #526274;
+  white-space: nowrap;
+}
+
+p {
+  margin: 8px 0 0;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  align-items: center;
+  gap: 48px;
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+
+.contact, .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 16px;
+}
+
+section {
+  margin-top: 38px;
+}
+
+h2 {
+  padding-bottom: 9px;
+  border-bottom: 1px solid #cbd6e1;
+  font-size: 23px;
+}
+
+h3 {
+  color: #105fae;
+  font-size: 20px;
+  text-wrap: pretty;
+}
+
+.manuscript {
+  margin-top: 20px;
+}
+
+.manuscript p {
+  margin-top: 5px;
+}
+
+.manuscript strong, .project-info b, .status {
+  white-space: nowrap;
 }
 
 .project-item {
-  display: flex;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(180px, 30%) 1fr;
+  gap: 22px;
   margin-top: 20px;
   padding: 20px;
-  border: 1px solid #ddd;
+  border: 1px solid #dbe1e8;
   border-radius: 10px;
-  background: #fdfdfd;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
 }
-
 
 .project-image {
   position: relative;
-  flex: 1;
-  max-width: 250px; /* 缩小宽度 */
-  margin-right: 20px;
-  width: 250px; /* 固定宽度 */
-  height: 200px; /* 固定高度，调整比例 */
-  border-radius: 12px; /* 圆角比例也稍作调整 */
-  overflow: hidden; /* 超出部分裁剪 */
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), 0 3px 5px rgba(0, 0, 0, 0.1);
+  align-self: start;
 }
 
 .project-image img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover; /* 图片裁剪并填充整个相框 */
-  object-position: center; /* 图片居中显示 */
-  transition: transform 0.3s ease; /* 添加动态效果 */
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
-.project-image:hover img {
-  transform: scale(1.05); /* 鼠标悬停时图片略微放大 */
-}
-
-.project-image .tag {
+.tag {
   position: absolute;
-  top: 8px; /* 根据缩小后的框大小调整位置 */
+  top: 8px;
   left: 8px;
-  background-color: #002b7f;
+  background: #002b7f;
   color: #fff;
-  font-size: 12px; /* 调整标签文字大小 */
-  padding: 4px 12px; /* 缩小标签内边距 */
-  border-radius: 6px; /* 圆角比例调整 */
-  font-weight: bold;
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
-}
-
-
-
-
-.project-info {
-  flex: 2;
-}
-
-.project-info h3 {
-  font-size: 20px;
-  color: #1772d0;
-  margin: 0 0 10px;
-}
-
-.project-info p {
-  font-size: 16px;
-  line-height: 1.6;
-  margin: 5px 0;
-}
-
-.project-info .highlight {
-  color: #000000;
-  font-weight: bold;
-}
-
-.links {
-  margin-top: 15px;
-}
-
-.links .paper-link {
-  background: #333; /* 深灰色背景 */
-  color: #fff; /* 白色文字 */
-  padding: 8px 15px;
-  text-decoration: none;
-  font-weight: bold;
+  font-size: 12px;
+  padding: 4px 10px;
   border-radius: 5px;
-  border: 1px solid #333; /* 增加边框，保持简约感 */
-  transition: all 0.3s ease; /* 添加平滑的过渡效果 */
-}
-
-.links .paper-link:hover {
-  background: #fff; /* 悬停时背景变为白色 */
-  color: #333; /* 悬停时文字变为深灰色 */
-  border: 1px solid #333; /* 保留边框样式 */
+  font-weight: bold;
 }
 
 .status {
   display: inline-block;
-  margin-left: 15px;
-  color: #e61b14;
-  font-style: italic;
+  margin-left: 12px;
+  color: #b02724;
+  font-weight: bold;
 }
 
+.links {
+  gap: 8px;
+}
 
+.paper-link {
+  background: #273441;
+  color: #fff;
+  padding: 7px 14px;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.paper-link:hover {
+  background: #105fae;
+  color: #fff;
+}
+
+@media (max-width: 680px) {
+  main {
+    padding: 26px 18px 40px;
+  }
+
+  .profile {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .portrait {
+    grid-row: 1;
+    width: 130px;
+    justify-self: center;
+  }
+
+  .contact {
+    justify-content: center;
+    overflow-wrap: anywhere;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  .project-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 14px;
+  }
+}

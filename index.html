@@ -1,132 +1,89 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zixuan Zeng - 曾梓暄</title>
-
-    <!-- Favicon Links -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="images/favicon/site.webmanifest">
-
-    <!-- CSS Link -->
-    <link rel="stylesheet" href="stylesheet.css">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Zixuan Zeng, PhD student at the School of Data Science, Fudan University. Research in computer vision, 3D reconstruction, and embodied artificial intelligence.">
+    <link rel="stylesheet" href="stylesheet.css?v=20261225">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-      <tbody>
-        <tr style="padding:0px">
-          <td style="padding:0px">
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-              <tbody>
-                <tr style="padding:0px">
-                  <td style="padding:2.5%;width:63%;vertical-align:middle">
-                    <p class="name" style="text-align: center;">
-                      Zixuan Zeng
-                    </p>
+    <main>
+      <header class="profile">
+        <div>
+          <h1>Zixuan Zeng <span lang="zh-Hans">曾梓暄</span></h1>
+          <p>I am a first-year PhD student at the School of Data Science, Fudan University.</p>
+          <p>My research interests include computer vision, 3D reconstruction, and embodied artificial intelligence.</p>
+          <div class="contact">
+            <a href="mailto:26110980040@m.fudan.edu.cn">26110980040@m.fudan.edu.cn</a>
+            <a href="https://github.com/DS-Zeng/">GitHub</a>
+          </div>
+        </div>
+        <a href="images/photo.jpg" class="portrait">
+          <img src="images/photo.jpg" alt="Zixuan Zeng">
+        </a>
+      </header>
 
-                    <br>
-                    <br>
+      <section>
+        <h2>Manuscripts Under Review</h2>
+        <article class="manuscript">
+          <h3>Uncovering Human Motion from Egocentric Video for Robot Learning</h3>
+          <p><strong>Zixuan Zeng</strong>, Jiahui Zhang, Ze Huang, Bozhou Zhang, Chun Gu, Hongyang Li, Li Zhang</p>
+        </article>
+        <article class="manuscript">
+          <h3>Learning from Bodies, Acting Beyond Them</h3>
+          <p>Jiahui Zhang, Bozhou Zhang, Ze Huang, Kaicheng Luo, <strong>Zixuan Zeng</strong>, Yuquan Zhou, Chun Gu, Li Zhang</p>
+        </article>
+      </section>
 
-                    <!-- Email 列表 -->
-                    <div class="email-list">
-                      <a href="mailto:22307110057@m.fudan.edu.cn">22307110057@m.fudan.edu.cn</a>
-                    </div>
+      <section>
+        <h2>Projects &amp; Publications</h2>
+        <!-- Ref-GS -->
+        <div class="project-item">
+          <div class="project-image">
+            <img src="images/cover/refGS/refGS.png" alt="3D Reconstruction">
+            <div class="tag">3D Reconstruction</div>
+          </div>
 
-                    <!-- Github 按钮 -->
-                    <p style="text-align: center">
-                      <a href="https://github.com/DS-Zeng/" class="github-link">Github</a>
-                    </p>
+          <div class="project-info">
+            <h3>Reflective Gaussian Splatting</h3>
 
+            <p><strong>Authors:</strong> Yuxuan Yao*, <b>Zixuan Zeng</b>*, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
+            <p><strong>Duration:</strong> <span class="highlight">Aug. 2024 – Nov. 2024</span> <span class="status">ICLR 2025</span></p>
 
-                  </td>
-                  <td style="padding:2.5%;width:40%;max-width:40%">
-                    <a href="images/photo.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/photo.jpg" class="hoverZoomLink"></a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-
-
-
-
-            <!-- Biography Section -->
-            <div class="section">
-              <h2 class="section-title">Biography</h2>
-              <p><strong>I am a junior student at the School of Data Science, Fudan University.</strong></p>
+            <p><strong>Description:</strong> Ref-Gaussian is a framework for real-time high-quality rendering that integrates physically based deferred rendering and Gaussian-grounded inter-reflection to unify reflective and non-reflective scene reconstruction.</p>
+            <div class="links">
+              <a href="https://arxiv.org/pdf/2412.19282" class="paper-link">PDF</a>
+              <a href="https://fudan-zvg.github.io/ref-gaussian/" class="paper-link">Project</a>
+              <a href="https://github.com/fudan-zvg/ref-gaussian" class="paper-link">GitHub</a>
             </div>
+          </div>
+        </div>
 
-            <!-- Research Interest Section -->
-            <div class="section">
-              <h2 class="section-title">Research Interest</h2>
-              <ul>
-                <li><strong>Computer Vision</strong></li>
-                <li><strong>3D Reconstruction</strong></li>
-                <li><strong>Embodied Artificial Intelligence</strong></li>
-              </ul>
+        <!-- IRGS -->
+        <div class="project-item">
+          <div class="project-image">
+            <img src="images/cover/IRGS/IRGS.jpg" alt="3D Reconstruction">
+            <div class="tag">3D Reconstruction</div>
+          </div>
+
+          <div class="project-info">
+            <h3>IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</h3>
+
+            <p><strong>Authors:</strong> Chun Gu, Xiaofei Wei, <b>Zixuan Zeng</b>, Yuxuan Yao, Li Zhang†</p>
+            <p><strong>Duration:</strong> <span class="highlight">Oct. 2024 – Jan. 2025</span> <span class="status">CVPR 2025</span></p>
+
+            <p><strong>Description:</strong> In this paper, we introduce inter-reflective Gaussian splatting for inverse rendering. We apply the full rendering equation without simplification and compute incident radiance on the fly using the proposed differentiable 2D Gaussian ray tracing. </p>
+            <div class="links">
+              <a href="https://arxiv.org/pdf/2412.15867" class="paper-link">PDF</a>
+              <a href="https://fudan-zvg.github.io/IRGS" class="paper-link">Project</a>
+              <a href="https://github.com/fudan-zvg/IRGS" class="paper-link">GitHub</a>
             </div>
-
-            <!-- Projects & Publications Section -->
-            <div class="section">
-              <h2 class="section-title">Projects & Publications</h2>
-
-              <!-- Ref-GS -->
-              <div class="project-item">
-                <div class="project-image">
-                  <img src="images/cover/refGS/refGS.png" alt="3D Reconstruction">
-                  <div class="tag">3D Reconstruction</div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Reflective Gaussian Splatting</h3>
-
-                  <p><strong>Authors:</strong> Yuxuan Yao*, <b>Zixuan Zeng</b>*, Chun Gu, Xiatian Zhu†, Li Zhang†</p>
-                  <p><strong>Duration:</strong> <span class="highlight">🔥 Aug. 2024 - Nov. 2024 🔥</span>  <span class="status">ICLR 2025</span></p>
-                  
-                  <p><strong>Description:</strong> Ref-Gaussian is a framework for real-time high-quality rendering that integrates physically based deferred rendering and Gaussian-grounded inter-reflection to unify reflective and non-reflective scene reconstruction.</p>
-                  <div class="links">
-                    <a href="https://arxiv.org/pdf/2412.19282" class="paper-link">PDF</a>
-                    <a href="https://fudan-zvg.github.io/ref-gaussian/" class="paper-link">Project</a>
-                    <a href="https://github.com/fudan-zvg/ref-gaussian" class="paper-link">Github</a>
-                  </div>
-                </div>
-              </div>
-
-
-              <!-- IRGS -->
-              <div class="project-item">
-                <div class="project-image">
-                  <img src="images/cover/IRGS/IRGS.jpg" alt="3D Reconstruction">
-                  <div class="tag">3D Reconstruction</div>
-                </div>
-
-                <div class="project-info">
-                  <h3>IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing</h3>
-
-                  <p><strong>Authors:</strong> Chun Gu, Xiaofei Wei, <b>Zixuan Zeng</b>, Yuxuan Yao, Li Zhang†</p>
-                  <p><strong>Duration:</strong> <span class="highlight">🔥 Oct. 2024 - Jan. 2025 🔥</span>  <span class="status">CVPR 2025</span></p>
-                  
-                  <p><strong>Description:</strong> In this paper, we introduce inter-reflective Gaussian splatting for inverse rendering. We apply the full rendering equation without simplification and compute incident radiance on the fly using the proposed differentiable 2D Gaussian ray tracing. </p>
-                  <div class="links">
-                    <a href="https://arxiv.org/abs/2412.15867" class="paper-link">PDF</a>
-                    <a href="https://fudan-zvg.github.io/IRGS" class="paper-link">Project</a>
-                    <a href="https://github.com/fudan-zvg/IRGS" class="paper-link">Github</a>
-                  </div>
-                </div>
-              </div>
-
-
-
-            </div>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
